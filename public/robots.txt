@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /lizard-demo/
+Sitemap: https://avr-logic.by/sitemap-index.xml

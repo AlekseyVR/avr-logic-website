@@ -3,9 +3,12 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+
+const title = 'Портфолио: ИИ-агенты и автоматизация | AVR Logic';
+const description = 'Кейсы AVR Logic: ИИ-консультант на сайте, Telegram-бот по питанию и система онлайн-записи. Автоматизация, которая снимает рутину с команды и ускоряет продажи.';
 ---
 
-<Layout>
+<Layout title={title} description={description}>
   <Header />
 
   <main class="min-h-screen py-8 md:pt-stack-lg md:pb-stack-lg">
@@ -53,10 +56,10 @@ import Footer from '../components/Footer.astro';
 
         <div class="flex flex-col gap-4 md:gap-6 p-4 md:p-8">
           <div class="flex flex-wrap gap-2 md:gap-stack-sm mb-2 md:mb-stack-sm">
-            <span class="bg-secondary-container text-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code">PYTHON</span>
-            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">LANGCHAIN</span>
-            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">FASTAPI</span>
-            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">CHROMADB</span>
+            <span class="bg-secondary-container text-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code">ИИ-КОНСУЛЬТАНТ</span>
+            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">БАЗА ЗНАНИЙ</span>
+            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">ТОЧНЫЕ ОТВЕТЫ</span>
+            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">ЛИДЫ В TELEGRAM</span>
           </div>
           
           <h2 class="font-headline-lg text-2xl md:text-4xl uppercase leading-none group-hover:italic transition-all">
@@ -65,17 +68,17 @@ import Footer from '../components/Footer.astro';
           
           <div class="font-body-lg text-sm md:text-base lg:text-lg text-on-surface space-y-3 md:space-y-4">
             <p><strong>Задача:</strong> Развернуть автономного ИИ-консультанта для сайта, который отвечает строго по внутренним документам (без галлюцинаций), консультирует по ассортименту и мгновенно передает теплые лиды менеджерам.</p>
-            <p><strong>Решение:</strong> Разработана полноценная White-Label SaaS-платформа. Агент самостоятельно парсит PDF-документы и Google-таблицы. Встроен лимитер от спама и защита бюджета API. Администратор получает расшифровки диалогов прямо в Telegram.</p>
+            <p><strong>Решение:</strong> Готовая платформа, которую можно развернуть под вашим брендом. ИИ сам изучает ваши прайсы, документы и таблицы, защищён от спама и лишних расходов. Все диалоги с клиентами приходят администратору в Telegram.</p>
           </div>
           
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2 md:mt-4 border-t-4 border-on-surface pt-4">
             <div>
               <p class="font-code text-xs md:text-sm text-on-surface-variant uppercase">Интеграция на сайт</p>
-              <p class="font-display text-xl md:text-2xl text-primary-container-on font-black">1 СТРОЧКА КОДА</p>
+              <p class="font-display text-xl md:text-2xl text-primary-container-on font-black">БЫСТРОЕ ПОДКЛЮЧЕНИЕ</p>
             </div>
             <div>
               <p class="font-code text-xs md:text-sm text-on-surface-variant uppercase">Основа данных</p>
-              <p class="font-label-bold text-sm md:text-lg">PDF + Google Sheets + Сайты</p>
+              <p class="font-label-bold text-sm md:text-lg">Прайсы, документы, сайты</p>
             </div>
           </div>
         </div>
@@ -89,9 +92,9 @@ import Footer from '../components/Footer.astro';
 
         <div class="flex flex-col gap-4 md:gap-6 p-4 md:p-8">
           <div class="flex flex-wrap gap-2 md:gap-stack-sm mb-2 md:mb-stack-sm">
-            <span class="bg-primary-container px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">TELEGRAM BOT</span>
-            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">AI COACH</span>
-            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">VISION LLM</span>
+            <span class="bg-primary-container px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">TELEGRAM-БОТ</span>
+            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">ПЕРСОНАЛЬНЫЙ ТРЕНЕР</span>
+            <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">РАСПОЗНАВАНИЕ ФОТО</span>
           </div>
 
           <h2 class="font-headline-lg text-2xl md:text-4xl uppercase leading-none group-hover:italic transition-all">
@@ -100,7 +103,7 @@ import Footer from '../components/Footer.astro';
 
           <div class="font-body-lg text-sm md:text-base lg:text-lg text-on-surface space-y-3 md:space-y-4">
             <p><strong>Задача:</strong> Создать персонального ИИ-ассистента по здоровому питанию в Telegram, который избавляет пользователя от ручного ведения дневников калорий.</p>
-            <p><strong>Решение:</strong> Разработан интерактивный бот на Python (Aiogram + FastAPI). Главная фишка — интеграция мультимодальной модели (Gemini Vision / OpenAI), которая за 3 секунды распознает состав и вес блюда по фотографии. Бот заносит данные в базу SQLite, трекает водный баланс и генерирует рецепты.</p>
+            <p><strong>Решение:</strong> Бот распознаёт состав и вес блюда по фотографии за 3 секунды. Ведёт дневник питания, считает калории, следит за водным балансом и предлагает рецепты.</p>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2 md:mt-4 border-t-4 border-on-surface pt-4">
@@ -110,7 +113,7 @@ import Footer from '../components/Footer.astro';
             </div>
             <div>
               <p class="font-code text-xs md:text-sm text-on-surface-variant uppercase">Стек решения</p>
-              <p class="font-label-bold text-sm md:text-lg">Python + Vision API + SQLite</p>
+              <p class="font-label-bold text-sm md:text-lg">Фото + дневник питания</p>
             </div>
           </div>
         </div>
@@ -118,8 +121,8 @@ import Footer from '../components/Footer.astro';
         <div class="border-4 border-on-surface h-full min-h-[250px] md:min-h-[400px] bg-secondary-container hard-shadow flex items-center justify-center relative overflow-hidden transition-transform group-hover:translate-x-[4px] group-hover:translate-y-[4px] group-hover:shadow-none active:translate-x-[4px] active:translate-y-[4px] active:shadow-none">
           <div class="absolute inset-0 custom-grid-bg opacity-20"></div>
           <img 
-            src="/images/NutriBot_cr_2.png" 
-            alt="Бот в Telegram, распознающий еду по фото" 
+            src="/images/NutriBot_cr_2.webp" 
+            alt="Бот в Telegram, распознающий еду по фото" loading="lazy" decoding="async" width="800" height="533" 
             class="w-full h-full object-cover object-center grayscale group-hover:grayscale-0 transition-all duration-500 scale-105 group-hover:scale-100 group-active:grayscale-0 group-active:scale-100"
           />
         </div>
@@ -127,7 +130,7 @@ import Footer from '../components/Footer.astro';
       </div>
     </section>
 
-    <!-- ПРОЕКТ 03: Система записи под ваш бизнес -->
+    <!-- ПРОЕКТ 03: Система онлайн-записи для Lizard Trail -->
     <section class="px-4 md:px-grid-margin py-8 md:py-stack-md border-b-4 border-on-surface bg-primary-fixed mb-8 md:mb-stack-lg group">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center">
 
@@ -139,12 +142,12 @@ import Footer from '../components/Footer.astro';
           </div>
 
           <h2 class="font-headline-lg text-2xl md:text-4xl uppercase leading-none group-hover:italic transition-all">
-            03. СИСТЕМА ЗАПИСИ ПОД&nbsp;ВАШ&nbsp;БИЗНЕС
+            03. СИСТЕМА ОНЛАЙН-ЗАПИСИ ДЛЯ LIZARD TRAIL
           </h2>
 
           <div class="font-body-lg text-sm md:text-base lg:text-lg text-on-surface space-y-3 md:space-y-4">
             <p><strong>Задача:</strong> Полностью автоматизировать запись и учет клиентов для эндуро-проката, обучения и сервиса. Убрать зависимость от звонков и шаблонных CRM, которые не учитывают групповые заезды, занятость техники и гидов.</p>
-            <p><strong>Решение:</strong> Разработана индивидуальная система записи и CRM под конкретные процессы проката: клиентское Telegram Mini App, панель менеджера с календарем заездов и карточками клиентов, канбан сервиса и авто-уведомления. Клиент оформляет бронь в Telegram за пару секунд, а команда получает заявку мгновенно — без компромиссов с шаблонными сервисами.</p>
+            <p><strong>Решение:</strong> Разработана индивидуальная система записи и CRM под конкретные процессы проката: клиентское Telegram-приложение, панель менеджера с календарем заездов и карточками клиентов, доска задач сервиса и авто-уведомления. Клиент оформляет бронь в Telegram за пару секунд, а команда получает заявку мгновенно — без компромиссов с шаблонными сервисами.</p>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2 md:mt-4 border-t-4 border-on-surface pt-4">
@@ -154,7 +157,7 @@ import Footer from '../components/Footer.astro';
             </div>
             <div>
               <p class="font-code text-xs md:text-sm text-on-surface-variant uppercase">Интеграции</p>
-              <p class="font-label-bold text-sm md:text-lg">Telegram Mini App + CRM + Уведомления</p>
+              <p class="font-label-bold text-sm md:text-lg">Telegram-приложение + CRM + уведомления</p>
             </div>
           </div>
 
@@ -204,7 +207,7 @@ import Footer from '../components/Footer.astro';
               id="portfolio-sim-iframe"
               src="/lizard-demo/index.html" 
               class="w-full h-full border-none bg-white pt-7"
-              title="Демо: система записи под ваш бизнес"
+              title="Демо: система онлайн-записи для Lizard Trail"
               loading="lazy">
             </iframe>
           </div>
@@ -218,7 +221,7 @@ import Footer from '../components/Footer.astro';
   <Footer />
 
   <script>
-    // Логика переключения режима симулятора «Система записи под ваш бизнес» на странице портфолио
+    // Логика переключения режима симулятора «Система онлайн-записи Lizard Trail» на странице портфолио
     const portSimBtns = document.querySelectorAll<HTMLButtonElement>('.portfolio-sim-btn');
     const portSimIframe = document.getElementById('portfolio-sim-iframe') as HTMLIFrameElement;
 

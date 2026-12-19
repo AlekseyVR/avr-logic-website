@@ -3,9 +3,12 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+
+const title = 'Контакты — обсудить проект | AVR Logic';
+const description = 'Свяжитесь с AVR Logic: email, Telegram или ИИ-ассистент на сайте. Обсудим автоматизацию процессов, ИИ-агентов и разработку под задачи вашего бизнеса.';
 ---
 
-<Layout>
+<Layout title={title} description={description}>
   <Header />
 
   <main class="min-h-screen pt-8 pb-28 md:pt-stack-lg md:pb-stack-lg px-4 md:px-grid-margin">

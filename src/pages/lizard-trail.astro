@@ -3,9 +3,12 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+
+const title = 'Кейс: система онлайн-записи для Lizard Trail | AVR Logic';
+const description = 'Кейс Lizard Trail: система онлайн-записи и CRM для эндуро-проката, мотошколы и сервиса. Бронь в Telegram за пару секунд. Живое интерактивное демо.';
 ---
 
-<Layout>
+<Layout title={title} description={description}>
   <Header />
 
   <main class="min-h-screen py-8 md:py-stack-lg">
@@ -17,23 +20,23 @@ import Footer from '../components/Footer.astro';
         <span>/</span>
         <a href="/portfolio" class="hover:text-secondary underline">Портфолио</a>
         <span>/</span>
-        <span class="text-secondary font-bold">Система записи под ваш бизнес</span>
+        <span class="text-secondary font-bold">Lizard Trail</span>
       </div>
 
       <div class="flex flex-wrap gap-2 mb-4">
-        <span class="bg-primary-fixed border-2 border-on-surface px-3 py-1 text-xs font-bold font-code uppercase">TELEGRAM MINI APP</span>
+        <span class="bg-primary-fixed border-2 border-on-surface px-3 py-1 text-xs font-bold font-code uppercase">TELEGRAM-ПРИЛОЖЕНИЕ</span>
         <span class="bg-secondary text-white border-2 border-on-surface px-3 py-1 text-xs font-bold font-code uppercase">ИНДИВИДУАЛЬНАЯ РАЗРАБОТКА</span>
         <span class="bg-white border-2 border-on-surface px-3 py-1 text-xs font-bold font-code uppercase">АВТОМАТИЗАЦИЯ БРОНИРОВАНИЯ</span>
         <span class="bg-primary-container border-2 border-on-surface px-3 py-1 text-xs font-bold font-code uppercase">ИНТЕРАКТИВНОЕ ДЕМО</span>
       </div>
 
       <h1 class="font-display text-3xl sm:text-5xl md:text-6xl lg:text-[68px] uppercase leading-[0.9] border-l-8 border-secondary pl-4 md:pl-6 max-w-5xl">
-        СИСТЕМА ЗАПИСИ<br/>
-        <span class="text-secondary italic">ПОД ВАШ БИЗНЕС</span>
+        СИСТЕМА ОНЛАЙН-ЗАПИСИ<br/>
+        <span class="text-secondary italic">ДЛЯ LIZARD TRAIL</span>
       </h1>
       
       <p class="font-body-lg text-base md:text-xl text-on-surface-variant mt-4 md:mt-6 max-w-3xl leading-relaxed">
-        Индивидуальная система записи для эндуро-проката, мотошколы и сервиса. Клиенты бронируют в Telegram за пару секунд — без звонков, регистрации и установки приложений. Менеджеры видят расписание, занятость техники и гидов в одном интерфейсе. Не нужно подстраивать бизнес под чужую CRM — решение собирается под ваши процессы и остается удобным для клиентов и команды.
+        Кейс Lizard Trail: индивидуальная система онлайн-записи для эндуро-проката, мотошколы и сервиса. Клиенты бронируют в Telegram за пару секунд — без звонков, регистрации и установки приложений. Менеджеры видят расписание, занятость техники и гидов в одном интерфейсе. Решение собрано под реальные процессы компании — без компромиссов с шаблонными CRM.
       </p>
     </section>
 
@@ -96,7 +99,7 @@ import Footer from '../components/Footer.astro';
                 id="demo-iframe"
                 src="/lizard-demo/index.html" 
                 class="w-full h-full border-none bg-white pt-7"
-                title="Демо: система записи под ваш бизнес">
+                title="Демо: система онлайн-записи для Lizard Trail">
               </iframe>
             </div>
           </div>
@@ -149,7 +152,7 @@ import Footer from '../components/Footer.astro';
                   3
                 </div>
                 <div>
-                  <h5 class="font-label-bold text-base uppercase">Мгновенный пуш менеджеру в рабочий чат</h5>
+                  <h5 class="font-label-bold text-base uppercase">Мгновенное уведомление менеджеру в рабочий чат</h5>
                   <p class="font-body-md text-sm text-on-surface-variant">
                     Вся информация моментально отправляется администраторам и инструкторам в Telegram. Ни один клиент не теряется, даже если команда в этот момент находится на выезде в лесу.
                   </p>
@@ -265,7 +268,7 @@ import Footer from '../components/Footer.astro';
             <div class="bg-secondary-container text-white border-2 border-on-surface px-2 py-1 text-[10px] font-bold font-code uppercase w-max mb-3">КОНВЕРСИЯ</div>
             <h4 class="font-label-bold text-lg uppercase mb-2">Максимум завершенных броней</h4>
             <p class="font-body-md text-xs md:text-sm text-on-surface-variant">
-              Чем проще путь клиента, тем выше продажи. Telegram Mini App работает молниеносно даже при слабом интернете, не отвлекая клиента лишними формальностями.
+              Чем проще путь клиента, тем выше продажи. Telegram-приложение работает молниеносно даже при слабом интернете, не отвлекая клиента лишними формальностями.
             </p>
           </div>
           <div class="mt-4 pt-3 border-t-2 border-on-surface font-code text-xs text-secondary font-bold">
@@ -278,11 +281,11 @@ import Footer from '../components/Footer.astro';
             <div class="bg-primary-fixed border-2 border-on-surface px-2 py-1 text-[10px] font-bold font-code uppercase w-max mb-3">ЭКОНОМИЯ</div>
             <h4 class="font-label-bold text-lg uppercase mb-2">Без скрытых абонентских плат</h4>
             <p class="font-body-md text-xs md:text-sm text-on-surface-variant">
-              Вам не нужно платить ежемесячные комиссии и подписки за каждое рабочее место менеджера. Единственный сопутствующий расход — недорогой VPS-хостинг для работы сервиса в интернете.
+              Вам не нужно платить ежемесячные комиссии и подписки за каждое рабочее место менеджера. Единственный сопутствующий расход — недорогой сервер для работы сервиса в интернете.
             </p>
           </div>
           <div class="mt-4 pt-3 border-t-2 border-on-surface font-code text-xs text-secondary font-bold">
-            VPS-хостинг от 15–20 BYN / мес
+            Сервер от 15–20 BYN / мес
           </div>
         </div>
 
@@ -328,7 +331,7 @@ import Footer from '../components/Footer.astro';
               <p class="font-body-md text-xs text-surface-container-highest mt-1">Клиент оформляет бронь в Telegram за пару секунд</p>
             </div>
             <div>
-              <div class="font-display text-4xl md:text-5xl text-primary-fixed font-black">VPS-хостинг</div>
+              <div class="font-display text-4xl md:text-5xl text-primary-fixed font-black">Сервер</div>
               <p class="font-label-bold text-sm uppercase mt-1">Единственный регулярный расход</p>
               <p class="font-body-md text-xs text-surface-container-highest mt-1">Только аренда сервера (~15–20 BYN/мес) без абонплат за CRM</p>
             </div>

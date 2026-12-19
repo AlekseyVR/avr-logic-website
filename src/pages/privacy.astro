@@ -3,9 +3,12 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+
+const title = 'Политика обработки данных | AVR Logic';
+const description = 'Политика обработки персональных данных avr-logic.by: какие данные собираются, зачем и как запросить их изменение или удаление.';
 ---
 
-<Layout>
+<Layout title={title} description={description}>
   <Header />
 
   <main class="bg-surface-bright min-h-screen border-b-4 border-on-surface pb-12 md:pb-stack-lg">
