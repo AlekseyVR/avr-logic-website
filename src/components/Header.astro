@@ -28,7 +28,7 @@
     ОБСУДИТЬ ПРОЕКТ
   </a>
 
-  <button class="lg:hidden p-2 border-4 border-on-surface bg-white flex items-center justify-center cursor-pointer active:translate-y-[2px] transition-transform" id="menu-toggle-btn" aria-label="Toggle Menu">
+  <button class="lg:hidden p-2 border-4 border-on-surface bg-white flex items-center justify-center cursor-pointer active:translate-y-[2px] transition-transform" id="menu-toggle-btn" aria-label="Открыть меню">
     <span class="material-symbols-outlined" id="menu-icon">menu</span>
   </button>
 
@@ -65,6 +65,7 @@
       mobileNav?.classList.remove('flex');
       if (menuIcon) menuIcon.textContent = 'menu';
     }
+    toggleBtn?.setAttribute('aria-label', mobileNav?.classList.contains('hidden') ? 'Открыть меню' : 'Закрыть меню');
   };
 
   // Слушаем клик по бургеру

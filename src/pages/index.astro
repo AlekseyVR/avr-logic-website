@@ -4,9 +4,12 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ServiceCard from '../components/ServiceCard.astro';
+
+const title = 'Автоматизация бизнеса и ИИ-агенты под ключ | AVR Logic';
+const description = 'Автоматизация бизнеса, ИИ-агенты и Telegram-боты под ключ. Сайты, интеграции и умные помощники, которые отвечают клиентам 24/7 и экономят время команды.';
 ---
 
-<Layout>
+<Layout title={title} description={description}>
   <Header />
 
   <main>
@@ -24,29 +27,29 @@ import ServiceCard from '../components/ServiceCard.astro';
             <span class="font-code text-[8px] uppercase tracking-widest">Перетащи меня</span>
             <span class="material-symbols-outlined !text-[12px]">drag_pan</span>
           </div>
-          <h2 class="font-headline-md text-base sm:text-lg md:text-2xl uppercase italic leading-tight">
-            Внедряю автоматизацию & ИИ / RAG агентов.<br class="hidden sm:block"/>
-            Telegram-боты & Mini Apps.
-          </h2>
+          <h1 class="font-headline-md text-base sm:text-lg md:text-2xl uppercase italic leading-tight">
+            Внедряю автоматизацию и ИИ-помощников.<br class="hidden sm:block"/>
+            Telegram-боты и мини-приложения.
+          </h1>
         </div>
       </div>
 
       <div class="relative flex-1 bg-primary-container border-b-4 md:border-b-0 md:border-r-4 border-on-surface flex items-center justify-center overflow-hidden min-h-[33vh] md:min-h-0">
-        <h2 class="font-display text-[25vw] md:text-[18vw] uppercase font-black text-on-surface opacity-100 leading-none select-none hover:italic transition-all">WEB</h2>
+        <div class="font-display text-[25vw] md:text-[18vw] uppercase font-black text-on-surface opacity-100 leading-none select-none hover:italic transition-all">WEB</div>
         <div class="absolute inset-0 flex items-end justify-start p-4 opacity-10 pointer-events-none">
           <span class="material-symbols-outlined !text-[120px] md:!text-[200px]">language</span>
         </div>
       </div>
 
       <div class="relative flex-1 bg-secondary border-b-4 md:border-b-0 md:border-r-4 border-on-surface flex items-center justify-center overflow-hidden min-h-[33vh] md:min-h-0">
-        <h2 class="font-display text-[25vw] md:text-[18vw] uppercase font-black text-white leading-none select-none hover:italic transition-all -rotate-90 md:rotate-0">AUTO</h2>
+        <div class="font-display text-[25vw] md:text-[18vw] uppercase font-black text-white leading-none select-none hover:italic transition-all -rotate-90 md:rotate-0">AUTO</div>
         <div class="absolute inset-0 flex items-center justify-center opacity-10 pointer-events-none">
           <span class="material-symbols-outlined !text-[120px] md:!text-[200px] text-white">settings_suggest</span>
         </div>
       </div>
 
       <div class="relative flex-1 bg-on-surface flex items-center justify-center overflow-hidden min-h-[33vh] md:min-h-0">
-        <h2 class="font-display text-[25vw] md:text-[18vw] uppercase font-black text-primary-container leading-none select-none hover:italic transition-all">AI</h2>
+        <div class="font-display text-[25vw] md:text-[18vw] uppercase font-black text-primary-container leading-none select-none hover:italic transition-all">AI</div>
         <div class="absolute inset-0 flex items-start justify-end p-4 opacity-10 pointer-events-none">
           <span class="material-symbols-outlined !text-[120px] md:!text-[200px] text-surface">psychology</span>
         </div>
@@ -54,26 +57,26 @@ import ServiceCard from '../components/ServiceCard.astro';
 
       <div class="absolute top-[75%] md:top-2/3 left-0 w-full bg-on-surface text-surface py-4 md:py-6 border-y-4 border-on-surface z-20 -translate-y-1/2 rotate-[-2deg] scale-110 shadow-2xl">
         <div class="marquee flex gap-8 md:gap-12 items-center">
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">PYTHON</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">АВТОМАТИЗАЦИЯ БИЗНЕСА</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">N8N AUTOMATION</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">TELEGRAM-БОТЫ</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">TELEGRAM MINI APPS</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">ИИ-КОНСУЛЬТАНТЫ</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">RAG SYSTEMS</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">ОНЛАЙН-ЗАПИСЬ</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">OPENAI / LLM</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">ИНТЕГРАЦИИ ПОД КЛЮЧ</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
           
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">PYTHON</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">АВТОМАТИЗАЦИЯ БИЗНЕСА</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">N8N AUTOMATION</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">TELEGRAM-БОТЫ</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">TELEGRAM MINI APPS</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">ИИ-КОНСУЛЬТАНТЫ</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">RAG SYSTEMS</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">ОНЛАЙН-ЗАПИСЬ</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
-          <span class="font-label-bold text-lg md:text-2xl uppercase italic">OPENAI / LLM</span>
+          <span class="font-label-bold text-lg md:text-2xl uppercase italic">ИНТЕГРАЦИИ ПОД КЛЮЧ</span>
           <span class="material-symbols-outlined !text-xl md:!text-3xl text-secondary">star</span>
         </div>
       </div>
@@ -101,7 +104,7 @@ import ServiceCard from '../components/ServiceCard.astro';
             </button>
             <div class="accordion-content px-4 md:px-6 py-6 border-t-4 border-on-surface block">
               <p class="font-body-md text-sm md:text-base text-on-surface-variant leading-relaxed">
-                Я SDET-инженер с опытом и экспертизой из крупных и успешных ИТ-компаний. Запускаю этот проект самостоятельно, чтобы оценить реальный спрос бизнеса на сложные веб-решения, автоматизацию процессов и кастомных ИИ-агентов.
+                Я инженер с опытом из крупных ИТ-компаний. Запускаю этот проект самостоятельно, чтобы оценить реальный спрос бизнеса на веб-решения, автоматизацию процессов и ИИ-помощников.
               </p>
             </div>
           </div>
@@ -138,7 +141,7 @@ import ServiceCard from '../components/ServiceCard.astro';
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="bg-white border-4 border-on-surface p-5 md:p-6 hard-shadow flex flex-col gap-3 md:gap-4 hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-none active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all">
           <div class="font-code text-[10px] md:text-xs font-bold text-secondary uppercase">[ 01. БЮДЖЕТ ]</div>
-          <h4 class="font-label-bold text-lg md:text-xl uppercase text-on-surface border-b-2 border-on-surface pb-1">Конкурентная оплата</h4>
+          <h3 class="font-label-bold text-lg md:text-xl uppercase text-on-surface border-b-2 border-on-surface pb-1">Конкурентная оплата</h3>
           <p class="font-body-md text-xs md:text-sm text-on-surface-variant">
             Я только начинаю развивать практику в рамках этого проекта, поэтому предлагаю senior-экспертизу по ценам существенно выгоднее средних рыночных предложений ИТ-студий.
           </p>
@@ -146,7 +149,7 @@ import ServiceCard from '../components/ServiceCard.astro';
 
         <div class="bg-white border-4 border-on-surface p-5 md:p-6 hard-shadow flex flex-col gap-3 md:gap-4 hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-none active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all">
           <div class="font-code text-[10px] md:text-xs font-bold text-secondary uppercase">[ 02. КОНТРОЛЬ ]</div>
-          <h4 class="font-label-bold text-lg md:text-xl uppercase text-on-surface border-b-2 border-on-surface pb-1">Работа без посредников</h4>
+          <h3 class="font-label-bold text-lg md:text-xl uppercase text-on-surface border-b-2 border-on-surface pb-1">Работа без посредников</h3>
           <p class="font-body-md text-xs md:text-sm text-on-surface-variant">
             Экономия времени и сохранение 100% контекста задачи. Прямой диалог позволяет мне максимально точно понять специфику вашего бизнеса, чтобы затем самостоятельно спроектировать правильную систему.
           </p>
@@ -154,7 +157,7 @@ import ServiceCard from '../components/ServiceCard.astro';
 
         <div class="bg-white border-4 border-on-surface p-5 md:p-6 hard-shadow flex flex-col gap-3 md:gap-4 hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-none active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all">
           <div class="font-code text-[10px] md:text-xs font-bold text-secondary uppercase">[ 03. ЧЕСТНОСТЬ ]</div>
-          <h4 class="font-label-bold text-lg md:text-xl uppercase text-on-surface border-b-2 border-on-surface pb-1">Фиксированный объем</h4>
+          <h3 class="font-label-bold text-lg md:text-xl uppercase text-on-surface border-b-2 border-on-surface pb-1">Фиксированный объем</h3>
           <p class="font-body-md text-xs md:text-sm text-on-surface-variant">
             Оплата идет за конкретный объем работы. Вы защищены от скрытых подписок. Со своей стороны я защищаю границы проекта: масштабирование после запуска оформляется как новый этап сотрудничества.
           </p>
@@ -162,7 +165,7 @@ import ServiceCard from '../components/ServiceCard.astro';
 
         <div class="bg-white border-4 border-on-surface p-5 md:p-6 hard-shadow flex flex-col gap-3 md:gap-4 hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-none active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all">
           <div class="font-code text-[10px] md:text-xs font-bold text-secondary uppercase">[ 04. СВОБОДА ]</div>
-          <h4 class="font-label-bold text-lg md:text-xl uppercase text-on-surface border-b-2 border-on-surface pb-1">Никаких «заложников»</h4>
+          <h3 class="font-label-bold text-lg md:text-xl uppercase text-on-surface border-b-2 border-on-surface pb-1">Никаких «заложников»</h3>
           <p class="font-body-md text-xs md:text-sm text-on-surface-variant">
             Я против привязки клиентов. Все домены и аккаунты оформляются на вас. Я передаю готовую систему, ключи и документацию. Ваша инфраструктура остается на 100% автономной.
           </p>
@@ -176,7 +179,7 @@ import ServiceCard from '../components/ServiceCard.astro';
         <ServiceCard variant="yellow" icon="language" title="САЙТЫ ДЛЯ БИЗНЕСА" desc="Разрабатываю современные корпоративные сайты и лендинги, которые продают. От быстрого запуска до сложных порталов с личными кабинетами и высокой конверсией." />
         <ServiceCard variant="orange" icon="settings_suggest" title="АВТОМАТИЗАЦИЯ ПРОЦЕССОВ" desc="Избавляю ваших сотрудников от ручной работы. Настраиваю интеграции между сайтом, CRM-системой и базами данных, чтобы заявки обрабатывались мгновенно." />
         <ServiceCard variant="light-yellow" icon="psychology" title="ВНЕДРЕНИЕ ИИ" desc="Создаю умных цифровых помощников, которые знают ваши прайсы и документы. Они могут консультировать клиентов на сайте 24/7, не устают и не совершают ошибок." />
-        <ServiceCard variant="blaze-orange" icon="send" title="TELEGRAM-ЭКОСИСТЕМА" desc="Превращаю мессенджер в полноценный канал продаж. Разрабатываю умных чат-ботов и полноцен веб-приложения (Mini Apps) прямо внутри Telegram." />
+        <ServiceCard variant="blaze-orange" icon="send" title="TELEGRAM-ЭКОСИСТЕМА" desc="Превращаю мессенджер в полноценный канал продаж. Разрабатываю умных чат-ботов и мини-приложения прямо внутри Telegram." />
       </div>
     </section>
 
@@ -205,21 +208,21 @@ import ServiceCard from '../components/ServiceCard.astro';
         <span class="font-code text-sm md:text-code uppercase font-bold text-secondary-container">[001 - 002]</span>
       </div>
       <div class="border-y-4 border-on-surface">
-        <!-- ПРОЕКТ 01: CUSTOM_RAG_ARCHITECT -->
+        <!-- ПРОЕКТ 01: ИИ-КОНСУЛЬТАНТ ПО ВАШИМ ДОКУМЕНТАМ -->
         <div class="group flex flex-col md:flex-row-reverse border-b-4 border-on-surface hover:bg-surface-container transition-colors">
           <div class="md:w-1/2 p-6 md:p-grid-margin flex flex-col justify-center gap-3 md:gap-stack-sm">
             <div class="flex gap-2 md:gap-stack-sm mb-2 md:mb-stack-sm">
-              <span class="bg-secondary-container text-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code">PYTHON</span>
-              <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">CUSTOM RAG</span>
+              <span class="bg-secondary-container text-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code">ИИ-КОНСУЛЬТАНТ</span>
+              <span class="bg-white px-2 py-1 md:px-3 md:py-1 border-2 border-on-surface text-[10px] md:text-xs font-bold font-code text-on-surface">БАЗА ЗНАНИЙ</span>
             </div>
-            <h3 class="font-headline-lg text-2xl md:text-headline-lg uppercase group-hover:italic transition-all">01. CUSTOM_RAG_ARCHITECT</h3>
-            <p class="font-body-lg text-base md:text-lg lg:text-body-lg max-w-md">Высокоточная система ИИ-консультирования на базе корпоративных документов без галлюцинаций моделей.</p>
-            <a class="mt-4 md:mt-stack-md flex items-center gap-2 font-label-bold text-sm md:text-base text-on-surface-variant group-hover:text-secondary" href="/portfolio">ПОДРОБНЕЕ<span class="material-symbols-outlined">arrow_forward</span></a>
+            <h3 class="font-headline-lg text-2xl md:text-headline-lg uppercase group-hover:italic transition-all">01. ИИ-КОНСУЛЬТАНТ ПО ВАШИМ ДОКУМЕНТАМ</h3>
+            <p class="font-body-lg text-base md:text-lg lg:text-body-lg max-w-md">ИИ-консультант, который отвечает клиентам строго по вашим документам — без выдумок и ошибок.</p>
+            <a class="mt-4 md:mt-stack-md flex items-center gap-2 font-label-bold text-sm md:text-base text-on-surface-variant group-hover:text-secondary" href="/portfolio">СМОТРЕТЬ КЕЙС<span class="material-symbols-outlined">arrow_forward</span></a>
           </div>
           <div class="md:w-1/2 border-t-4 md:border-t-0 md:border-r-4 border-on-surface overflow-hidden h-64 md:h-96 bg-neutral-900 flex items-center justify-center text-white relative">
               <img 
-                src="/images/screenaichat.jpg" 
-                alt="Схема работы RAG агента" 
+                src="/images/screenaichat.webp" 
+                alt="Схема работы ИИ-консультанта" loading="lazy" decoding="async" width="800" height="364" 
                 class="w-full h-full object-cover object-center grayscale group-hover:grayscale-0 transition-all duration-500 scale-105 group-hover:scale-100 group-active:grayscale-0 group-active:scale-100"
               />
           </div>
@@ -236,7 +239,7 @@ import ServiceCard from '../components/ServiceCard.astro';
             </div>
             
             <h3 class="font-headline-lg text-2xl md:text-headline-lg uppercase group-hover:italic transition-all">
-              02. СИСТЕМА ЗАПИСИ ПОД&nbsp;ВАШ&nbsp;БИЗНЕС
+              02. СИСТЕМА ОНЛАЙН-ЗАПИСИ ДЛЯ LIZARD TRAIL
             </h3>
             
             <p class="font-body-lg text-base md:text-lg lg:text-body-lg max-w-md text-on-surface-variant">
@@ -296,7 +299,7 @@ import ServiceCard from '../components/ServiceCard.astro';
                 id="main-sim-iframe"
                 src="/lizard-demo/index.html" 
                 class="w-full h-full border-none bg-white pt-7"
-                title="Демо: система записи под ваш бизнес"
+                title="Демо: система онлайн-записи для Lizard Trail"
                 loading="lazy">
               </iframe>
             </div>
@@ -454,7 +457,7 @@ import ServiceCard from '../components/ServiceCard.astro';
       }
     }
 
-    // Логика переключения режима симулятора «Система записи под ваш бизнес» на главной странице
+    // Логика переключения режима симулятора «Система онлайн-записи Lizard Trail» на главной странице
     const mainSimBtns = document.querySelectorAll<HTMLButtonElement>('.main-sim-btn');
     const mainSimIframe = document.getElementById('main-sim-iframe') as HTMLIFrameElement;
 
